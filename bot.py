@@ -26,7 +26,7 @@ class TowerFi:
             "User-Agent": FakeUserAgent().random
         }
         self.BASE_API = "https://tower-api-production.quasar-labs-main.workers.dev/api/v1"
-        self.RPC_URL = "https://eth-sepolia.g.alchemy.com/v2/o8D9JBdvhpw7_3PMPdMrY6gkZikH-yeh"
+        self.RPC_URL = "https://ethereum-sepolia-rpc.publicnode.com"
         self.EXPLORER = "https://sepolia.etherscan.io//tx/"
         self.ETH_CONTRACT_ADDRESS = "0x0000000000000000000000000000000000000000"
         self.WETH_CONTRACT_ADDRESS = "0x7b79995e5f793A07Bc00c21412e50Ecae098E7f9"
